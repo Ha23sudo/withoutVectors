@@ -38,7 +38,7 @@ class Ball {
 
   move(){
     this.locX += this.speedX;
-    this.locY += this.speedY;
+    this.locY += this.speedX;
   }
 
   bounce(){
